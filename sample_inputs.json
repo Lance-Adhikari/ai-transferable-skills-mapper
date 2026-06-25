@@ -1,0 +1,16 @@
+[
+  {
+    "experience": "Built a Flask app comparing secure and insecure cloud app versions.",
+    "tasks": "Created login pages, upload pages, dashboards, and security comparison notes.",
+    "tools": ["Python", "Flask", "GitHub", "Google Cloud"],
+    "goal": "Understand how secure design improves web applications.",
+    "career_interest": "cybersecurity"
+  },
+  {
+    "experience": "Created YouTube Shorts to explain math and science topics.",
+    "tasks": "Wrote scripts, edited videos, organized ideas, and published short educational content.",
+    "tools": ["Video editing", "YouTube", "AI tools"],
+    "goal": "Practice communication, creativity, and teaching.",
+    "career_interest": "digital content and education"
+  }
+]
